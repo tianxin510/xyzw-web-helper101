@@ -1,0 +1,325 @@
+{
+  "version": "1.1",
+  "exportTime": "2026-12-12T00:10:19.588Z",
+  "tokens": [
+    {
+      "id": "c42c27127798b28ec0ff654dd35a661b",
+      "name": "小小",
+      "token": "{\"roleToken\":\"OJeBqO39byr769sedQCAMPD7jZQWdxJqgRtP6J0mdLBf3rdg2O+rIdIB3cDDzjwvlBwV9BUQCb07w5xZ/Buqa8Tl5gxpumeiLNZxs8k6Yb+Zd7XopUsp41vUHycRf88GKsf70YPYRy5xcj+doADdTA/9328oayEefcBlho2nQ+o=\",\"roleId\":76505902,\"sessId\":179703397124375,\"connId\":1797033971251,\"isRestore\":0}",
+      "server": "6833服",
+      "wsUrl": "",
+      "remark": "小小",
+      "importMethod": "bin",
+      "sourceUrl": null,
+      "upgradedToPermanent": true,
+      "updatedAt": "2026-12-12T00:06:11.243Z"
+    },
+    {
+      "id": "c1c680542f20f7efca480600424f3550",
+      "name": "焉坏",
+      "token": "{\"roleToken\":\"ix7b5VdgsA6QqnpcvDzGTixCfwxVX1OPcpVzF61ahOB3HCuwGYKyIf31f+6nS2W6KTQnBsJhJVDMJwcXxDYna5X/Th22YVGNdUpBo9T1jkte+tsO/yG9rOaDVjNk8u5N3p5eN8NGS5L20qDOZ4DrnY9pzimmwanZZvRJMj0n5Y4=\",\"roleId\":43300963,\"sessId\":179703397131495,\"connId\":1797033971320,\"isRestore\":0}",
+      "server": "6833服",
+      "wsUrl": "",
+      "remark": "焉坏",
+      "importMethod": "bin",
+      "sourceUrl": null,
+      "upgradedToPermanent": true,
+      "updatedAt": "2026-12-12T00:06:11.314Z"
+    },
+    {
+      "id": "b39b02fc6a1ddc90927a9bb2405f3dc6",
+      "name": "宁静",
+      "token": "{\"roleToken\":\"oTq7BE4miLkX5EgyNO+mQ8P0k7CijGPJEiBrV051BCcF5YHtMKlHNYDGH2AWR79340BXUqaE5Pw3kAJRAULmDahtXNoW+oo3QOdryX8pjhPvpO/bfwFqHZkX74jmqP8iAaxrarLY/05h6C1cMXTeW2lKMFoYVVFIw2Z+ZyN2ysA=\",\"roleId\":73885299,\"sessId\":179703398327159,\"connId\":1797033983275,\"isRestore\":0}",
+      "server": "6833服",
+      "wsUrl": "",
+      "remark": "宁静",
+      "importMethod": "bin",
+      "sourceUrl": null,
+      "upgradedToPermanent": true,
+      "updatedAt": "2026-12-12T00:06:23.272Z"
+    },
+    {
+      "id": "2a8b5d3ddcb3d07a4325d601b2767329",
+      "name": "取墨",
+      "token": "{\"roleToken\":\"l+9jUhlSsD4l7bZC28ww1G26LAmsjjBt+TMbdmebTH9fUB9ZXHV65+riDjZBzI+xz2xuj24pJJsqszztsFf2sXTa7Aa/zKVaQy6ZAEvz/RO8zjlgzQGxDpCrulZs5Ag5Ch+vxwRTb3qOHkGnY4o/US877ULenHEexFU0HFHL9mI=\",\"roleId\":76505769,\"sessId\":179703398332467,\"connId\":1797033983326,\"isRestore\":0}",
+      "server": "6833服",
+      "wsUrl": "",
+      "remark": "取墨",
+      "importMethod": "bin",
+      "sourceUrl": null,
+      "upgradedToPermanent": true,
+      "updatedAt": "2026-12-12T00:06:34.560Z"
+    },
+    {
+      "id": "63c2aa4fce0ef8f538724102d48bdcc7",
+      "name": "晚风",
+      "token": "{\"roleToken\":\"arx6rUm5unsLw9zuwqTDowHFUSG4HnuDWpuy9myXFWP2cAILm8pxM9I0ZEB2IdnCzCttZMSThkrRxPzzG8a3mWAjPirZRRJCn7dVhtyBuD4vcmPUSM3kNbyrhYGdbcCS1lLxBD3F1bnejovQL/bIfG3m18AVfZZ1LjtLCkh1tXU=\",\"roleId\":52341867,\"sessId\":179703385337785,\"connId\":1797033853381,\"isRestore\":0}",
+      "server": "6833服",
+      "wsUrl": "",
+      "remark": "晚风",
+      "importMethod": "bin",
+      "sourceUrl": null,
+      "upgradedToPermanent": true,
+      "updatedAt": "2026-12-12T00:04:13.377Z"
+    },
+    {
+      "id": "c1d2783aab44281d7aabda85ced5512d",
+      "name": "无心",
+      "token": "{\"roleToken\":\"ura+kREwmQIaZCOv3OnzNS7Tf2uD8lTlEY//GgsCiO1ZL8nArC/Cd73dg0y/TLlAjFqXk/UNgA2OkgzUIAfJDHHEK7vqeR3bD4IPGpNgw7XznHEn9zJAMPFx8K3RYQmFINUMACI0Db6FJ9c+L7Y2CYwxj3GVKWoe4V7yZ9fGWpE=\",\"roleId\":76065370,\"sessId\":179703399620452,\"connId\":1797033996208,\"isRestore\":0}",
+      "server": "6833服",
+      "wsUrl": "",
+      "remark": "无心",
+      "importMethod": "bin",
+      "sourceUrl": null,
+      "upgradedToPermanent": true,
+      "updatedAt": "2026-12-12T00:06:36.204Z"
+    },
+    {
+      "id": "d156cf02e9fbfd4890d71225691cd1dc",
+      "name": "咸鱼",
+      "token": "{\"roleToken\":\"XmijyeWywnlWay2utHXXw97v06pCAUhDvvWNVNQUk4X0fmmqFK9SJIX62zisHXt/7fuqA4CEttG0JAgWFQOHrLOQciFwU/MmWIdIr3ZWYE3LrtUuPv1v3IR2omNzXv21+/xOrvB13b+eGFFvq38d73bAU7thTPXRKhDvS6taXqM=\",\"roleId\":76065476,\"sessId\":179703399635694,\"connId\":1797033996358,\"isRestore\":0}",
+      "server": "6833服",
+      "wsUrl": "",
+      "remark": "咸鱼",
+      "importMethod": "bin",
+      "sourceUrl": null,
+      "upgradedToPermanent": true,
+      "updatedAt": "2026-12-12T00:06:47.536Z"
+    }
+  ],
+  "scheduledTasks": [
+    {
+      "id": "task_1796991222311",
+      "name": "日常",
+      "runType": "daily",
+      "runTime": "01:08",
+      "cronExpression": "",
+      "selectedTokens": [
+        "c42c27127798b28ec0ff654dd35a661b",
+        "c1c680542f20f7efca480600424f3550",
+        "b39b02fc6a1ddc90927a9bb2405f3dc6",
+        "2a8b5d3ddcb3d07a4325d601b2767329",
+        "63c2aa4fce0ef8f538724102d48bdcc7",
+        "c1d2783aab44281d7aabda85ced5512d",
+        "d156cf02e9fbfd4890d71225691cd1dc"
+      ],
+      "selectedTasks": [
+        "startBatch",
+        "batchlingguanzi",
+        "batchclubsign",
+        "batchGenieSweep",
+        "batcharenafight",
+        "batchCampChallenge",
+        "store_purchase",
+        "store_syncpurchaseconfig",
+        "climbTower"
+      ],
+      "legionApplyTargetId": null,
+      "enabled": true
+    },
+    {
+      "id": "task_1796991446983",
+      "name": "挂机奖励",
+      "runType": "cron",
+      "runTime": null,
+      "cronExpression": "0 8,20 * * *",
+      "selectedTokens": [
+        "c42c27127798b28ec0ff654dd35a661b",
+        "c1c680542f20f7efca480600424f3550",
+        "b39b02fc6a1ddc90927a9bb2405f3dc6",
+        "2a8b5d3ddcb3d07a4325d601b2767329",
+        "63c2aa4fce0ef8f538724102d48bdcc7",
+        "c1d2783aab44281d7aabda85ced5512d",
+        "d156cf02e9fbfd4890d71225691cd1dc"
+      ],
+      "selectedTasks": [
+        "claimHangUpRewards",
+        "batchAddHangUpTime",
+        "resetBottles"
+      ],
+      "legionApplyTargetId": null,
+      "enabled": true
+    },
+    {
+      "id": "task_1796991915507",
+      "name": "爬塔罐子",
+      "runType": "cron",
+      "runTime": null,
+      "cronExpression": "0 */4 * * *",
+      "selectedTokens": [
+        "c42c27127798b28ec0ff654dd35a661b",
+        "c1c680542f20f7efca480600424f3550",
+        "b39b02fc6a1ddc90927a9bb2405f3dc6",
+        "2a8b5d3ddcb3d07a4325d601b2767329",
+        "63c2aa4fce0ef8f538724102d48bdcc7",
+        "c1d2783aab44281d7aabda85ced5512d",
+        "d156cf02e9fbfd4890d71225691cd1dc"
+      ],
+      "selectedTasks": [
+        "climbTower",
+        "resetBottles"
+      ],
+      "legionApplyTargetId": null,
+      "enabled": true
+    }
+  ],
+  "batchSettings": {
+    "boxCount": 100,
+    "fishCount": 100,
+    "recruitCount": 100,
+    "defaultBoxType": 2001,
+    "defaultFishType": 1,
+    "blackMarketPurchaseList": [
+      {
+        "itemId": 1012,
+        "discount": 9,
+        "note": "黄金鱼竿"
+      },
+      {
+        "itemId": 2002,
+        "discount": 5,
+        "note": "青铜宝箱"
+      },
+      {
+        "itemId": 2003,
+        "discount": 5,
+        "note": "黄金宝箱"
+      }
+    ],
+    "commandDelay": 500,
+    "taskDelay": 500,
+    "actionDelay": 300,
+    "battleDelay": 500,
+    "refreshDelay": 1000,
+    "longDelay": 3000,
+    "maxActive": 2,
+    "tokenListColumns": 2
+  },
+  "tokenSettings": [
+    {
+      "tokenId": "c42c27127798b28ec0ff654dd35a661b",
+      "settings": {
+        "arenaFormation": 1,
+        "bossFormation": 1,
+        "bossTimes": 2,
+        "claimBottle": true,
+        "payRecruit": true,
+        "openBox": true,
+        "arenaEnable": true,
+        "claimHangUp": true,
+        "claimEmail": true,
+        "blackMarketPurchase": true,
+        "commandDelay": 500,
+        "taskDelay": 500,
+        "towerFormation": 1,
+        "templateId": "1796992409594"
+      }
+    },
+    {
+      "tokenId": "c1c680542f20f7efca480600424f3550",
+      "settings": {
+        "arenaFormation": 1,
+        "towerFormation": 1,
+        "bossFormation": 1,
+        "bossTimes": 2,
+        "claimBottle": true,
+        "payRecruit": true,
+        "openBox": true,
+        "arenaEnable": true,
+        "claimHangUp": true,
+        "claimEmail": true,
+        "blackMarketPurchase": true,
+        "templateId": "1796992409594"
+      }
+    },
+    {
+      "tokenId": "b39b02fc6a1ddc90927a9bb2405f3dc6",
+      "settings": {
+        "arenaFormation": 1,
+        "towerFormation": 1,
+        "bossFormation": 1,
+        "bossTimes": 2,
+        "claimBottle": true,
+        "payRecruit": true,
+        "openBox": true,
+        "arenaEnable": true,
+        "claimHangUp": true,
+        "claimEmail": true,
+        "blackMarketPurchase": true,
+        "templateId": "1796992409594"
+      }
+    },
+    {
+      "tokenId": "2a8b5d3ddcb3d07a4325d601b2767329",
+      "settings": {
+        "arenaFormation": 1,
+        "towerFormation": 1,
+        "bossFormation": 1,
+        "bossTimes": 2,
+        "claimBottle": true,
+        "payRecruit": true,
+        "openBox": true,
+        "arenaEnable": true,
+        "claimHangUp": true,
+        "claimEmail": true,
+        "blackMarketPurchase": true,
+        "templateId": "1796992409594"
+      }
+    },
+    {
+      "tokenId": "63c2aa4fce0ef8f538724102d48bdcc7",
+      "settings": {
+        "arenaFormation": 1,
+        "bossFormation": 1,
+        "bossTimes": 2,
+        "claimBottle": true,
+        "payRecruit": true,
+        "openBox": true,
+        "arenaEnable": true,
+        "claimHangUp": true,
+        "claimEmail": true,
+        "blackMarketPurchase": true,
+        "commandDelay": 500,
+        "taskDelay": 500,
+        "towerFormation": 1,
+        "templateId": "1796992409594"
+      }
+    },
+    {
+      "tokenId": "c1d2783aab44281d7aabda85ced5512d",
+      "settings": {
+        "arenaFormation": 1,
+        "bossFormation": 1,
+        "bossTimes": 2,
+        "claimBottle": true,
+        "payRecruit": true,
+        "openBox": true,
+        "arenaEnable": true,
+        "claimHangUp": true,
+        "claimEmail": true,
+        "blackMarketPurchase": true,
+        "commandDelay": 500,
+        "taskDelay": 500,
+        "towerFormation": 1,
+        "templateId": "1796992409594"
+      }
+    },
+    {
+      "tokenId": "d156cf02e9fbfd4890d71225691cd1dc",
+      "settings": {
+        "arenaFormation": 1,
+        "towerFormation": 1,
+        "bossFormation": 1,
+        "bossTimes": 2,
+        "claimBottle": true,
+        "payRecruit": true,
+        "openBox": true,
+        "arenaEnable": true,
+        "claimHangUp": true,
+        "claimEmail": true,
+        "blackMarketPurchase": true,
+        "templateId": "1796992409594"
+      }
+    }
+  ]
+}

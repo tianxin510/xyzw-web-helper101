@@ -1,0 +1,17 @@
+{
+  "name": "xyzw-local-runner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "XYZW 纯后端本地定时任务命令行守护脚本",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "run-now": "node index.js --now",
+    "pm2:start": "pm2 start ecosystem.config.cjs && pm2 save",
+    "pm2:logs": "pm2 logs xyzw-local-runner"
+  },
+  "dependencies": {
+    "node-cron": "^3.0.3",
+    "ws": "^8.18.0"
+  }
+}
