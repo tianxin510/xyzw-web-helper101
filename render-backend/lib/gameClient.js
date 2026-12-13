@@ -168,9 +168,15 @@ class GameClient {
     return new Promise((resolve, reject) => {
       this.log("连接中:", this._wsUrl.split("?")[0]);
 
-      let socket;
+let socket;
       try {
-        socket = new WebSocket(this._wsUrl);
+        socket = new WebSocket(this._wsUrl, {
+          headers: {
+            Origin: "https://xxz-xyzw.hortorgames.com",
+            "User-Agent":
+              "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 MicroMessenger/7.0.20.1781(0x6700143B) NetType/WIFI MiniProgramEnv/Windows WindowsWechat/WMPF",
+          },
+        });
       } catch (err) {
         reject(err);
         return;
